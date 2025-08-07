@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - HomeCook</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    {% include 'includes/session_control.html' %}
+</head>
+<body>
+    <header>
+        <h1>HomeCook</h1>
+        <nav>
+            <a href="{{ url_for('index') }}">Home</a>
+            <a href="{{ url_for('logout') }}">Logout</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Your Cart</h2>
+        <ul>
+            {% for item in cart_items %}
+                <li>
+                    <h3>{{ item.dish[2] }}</h3>
+                    <p>Price: ₹{{ item.dish[3] }}</p>
+                    <p>Quantity: {{ item.quantity }}</p>
+                    <p>Total: ₹{{ item.dish[3] * item.quantity }}</p>
+                </li>
+            {% endfor %}
+        </ul>
+        <h3>Total: ₹{{ total }}</h3>
+        <form action="{{ url_for('place_order') }}" method="POST">
+            <input type="hidden" name="restaurant_id" value="{{ cart_items[0].dish[1] }}">
+            <button type="submit">Place Order</button>
+        </form>
+    </main>
+
+    <script>
+        // Session control for back/forward navigation
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check if page was loaded from cache (back/forward)
+            if (window.performance && window.performance.navigation.type === 2) {
+                fetch('/check_session')
+                    .then(response => response.json())
+                    .then(data => {
+                        if (!data.authenticated) {
+                            window.location.href = '/user_login';
+                        }
+                    });
+            }
+            
+            // Force reload if page was restored from bfcache
+            window.onpageshow = function(event) {
+                if (event.persisted) {
+                    window.location.reload();
+                }
+            };
+        });
+        </script>
+        
+</body>
+</html>

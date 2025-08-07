@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Food - HomeCook</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    {% include 'includes/session_control.html' %}
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-top">
+            <div class="logo">
+                <img src="{{ url_for('static', filename='images/logo.png') }}" alt="HomeCook Logo">
+            </div>
+            <nav>
+                <a href="{{ url_for('index') }}">Home</a>
+                <a href="{{ url_for('login') }}">Login</a>
+                <a href="{{ url_for('register') }}">Sign Up</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Order Section -->
+    <section class="order-section">
+        <h2>Order Food</h2>
+        <p>Browse and order from a variety of healthy meals.</p>
+        <!-- Add order form or restaurant listings here -->
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2023 HomeCook. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Session control for back/forward navigation
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check if page was loaded from cache (back/forward)
+            if (window.performance && window.performance.navigation.type === 2) {
+                fetch('/check_session')
+                    .then(response => response.json())
+                    .then(data => {
+                        if (!data.authenticated) {
+                            window.location.href = '/user_login';
+                        }
+                    });
+            }
+            
+            // Force reload if page was restored from bfcache
+            window.onpageshow = function(event) {
+                if (event.persisted) {
+                    window.location.reload();
+                }
+            };
+        });
+        </script>
+        
+</body>
+</html>

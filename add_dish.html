@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New Dish - HomeCook</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #ff6f61;
+            --primary-dark: #e05a50;
+            --sidebar: #2c3e50;
+            --sidebar-hover: #34495e;
+            --card-bg: #ffffff;
+            --text: #333333;
+            --text-light: #7f8c8d;
+            --border: #ecf0f1;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            display: flex;
+            min-height: 100vh;
+            background-color: #f5f5f5;
+            color: var(--text);
+        }
+        
+        /* Sidebar Styles */
+        .sidebar {
+            width: 250px;
+            background-color: var(--sidebar);
+            color: white;
+            padding: 20px 0;
+            height: 100vh;
+            position: sticky;
+            top: 0;
+            transition: all 0.3s;
+        }
+        
+        .logo {
+            text-align: center;
+            padding: 0 20px 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            margin-bottom: 20px;
+        }
+        
+        .logo h2 {
+            color: white;
+            font-size: 1.5rem;
+        }
+        
+        .nav-menu {
+            list-style: none;
+        }
+        
+        .nav-menu li {
+            margin-bottom: 5px;
+        }
+        
+        .nav-menu a {
+            display: flex;
+            align-items: center;
+            padding: 12px 20px;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s;
+            border-left: 3px solid transparent;
+        }
+        
+        .nav-menu a:hover, .nav-menu a.active {
+            background-color: var(--sidebar-hover);
+            border-left: 3px solid var(--primary);
+        }
+        
+        .nav-menu i {
+            margin-right: 10px;
+            width: 20px;
+            text-align: center;
+        }
+        
+        /* Main Content Styles */
+        .main-content {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .header h1 {
+            font-size: 1.8rem;
+            color: var(--text);
+        }
+        
+        .profile-pic {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        
+        /* Add Dish Form */
+        .form-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .form-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+        
+        .form-title {
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            color: var(--text);
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 10px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+        
+        textarea.form-control {
+            min-height: 100px;
+            resize: vertical;
+        }
+        
+        .image-preview {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            display: none;
+        }
+        
+        .btn {
+            padding: 12px 25px;
+            border-radius: 6px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s;
+            border: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 1rem;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+        
+        .btn-secondary {
+            background-color: var(--text-light);
+            color: white;
+        }
+        
+        .btn-secondary:hover {
+            background-color: #6c757d;
+            transform: translateY(-2px);
+        }
+        
+        .form-actions {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        
+        .file-upload-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 15px;
+            background-color: var(--text-light);
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .file-upload-btn:hover {
+            background-color: #6c757d;
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            .sidebar {
+                width: 70px;
+                overflow: hidden;
+            }
+            
+            .logo h2, .nav-menu span {
+                display: none;
+            }
+            
+            .nav-menu a {
+                justify-content: center;
+                padding: 15px 0;
+            }
+            
+            .nav-menu i {
+                margin-right: 0;
+                font-size: 1.2rem;
+            }
+            
+            .form-actions {
+                flex-direction: column;
+            }
+            
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+    {% include 'includes/session_control.html' %}
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="logo">
+            <h2>HomeCook</h2>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="{{ url_for('cook_dashboard') }}"><i class="fas fa-home"></i> <span>Dashboard</span></a></li>
+            <li><a href="{{ url_for('add_dish') }}" class="active"><i class="fas fa-plus-circle"></i> <span>Add Dish</span></a></li>
+            <li><a href="{{ url_for('logout') }}"><i class="fas fa-sign-out-alt"></i> <span>Logout</span></a></li>
+        </ul>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <div class="header">
+            <h1>Add New Dish</h1>
+            <img src="https://ui-avatars.com/api/?name={{ cook.name }}&background=ff6f61&color=fff" 
+                 class="profile-pic" 
+                 alt="Profile">
+        </div>
+
+        <div class="form-container">
+            <div class="form-card">
+                <h2 class="form-title">Create New Dish</h2>
+                
+                <form method="POST" action="{{ url_for('add_dish') }}" enctype="multipart/form-data">
+                    <!-- Image Upload -->
+                    <div class="form-group">
+                        <label>Dish Image</label>
+                        <img id="image-preview" class="image-preview" alt="Image preview will appear here">
+                        <label for="image" class="file-upload-btn">
+                            <i class="fas fa-camera"></i> Choose Image
+                        </label>
+                        <input type="file" id="image" name="image" accept="image/*" style="display: none;" onchange="previewImage(this)">
+                    </div>
+                    
+                    <!-- Dish Name -->
+                    <div class="form-group">
+                        <label for="name">Dish Name*</label>
+                        <input type="text" class="form-control" id="name" name="name" required>
+                    </div>
+                    
+                    <!-- Description -->
+                    <div class="form-group">
+                        <label for="description">Description*</label>
+                        <textarea class="form-control" id="description" name="description" required></textarea>
+                    </div>
+                    
+                    <!-- Price -->
+                    <div class="form-group">
+                        <label for="price">Price ($)*</label>
+                        <input type="number" class="form-control" id="price" name="price" min="0" step="0.01" required>
+                    </div>
+                    
+                    <!-- Ingredients -->
+                    <div class="form-group">
+                        <label for="ingredients">Ingredients* (comma separated)</label>
+                        <textarea class="form-control" id="ingredients" name="ingredients" required placeholder="e.g., chicken, rice, spices"></textarea>
+                    </div>
+                    
+                    <!-- Cooking Time -->
+                    <div class="form-group">
+                        <label for="cooking_time">Cooking Time (minutes)*</label>
+                        <input type="number" class="form-control" id="cooking_time" name="cooking_time" min="1" required>
+                    </div>
+                    
+                    <!-- Spice Level -->
+                    <div class="form-group">
+                        <label for="spice_level">Spice Level*</label>
+                        <select class="form-control" id="spice_level" name="spice_level" required>
+                            <option value="mild">Mild</option>
+                            <option value="medium">Medium</option>
+                            <option value="spicy">Spicy</option>
+                            <option value="very spicy">Very Spicy</option>
+                        </select>
+                    </div>
+                    
+                    <!-- Availability -->
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" name="available" checked>
+                            Available for order
+                        </label>
+                    </div>
+                    
+                    <!-- Form Actions -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-save"></i> Add Dish
+                        </button>
+                        <a href="{{ url_for('cook_dashboard') }}" class="btn btn-secondary">
+                            <i class="fas fa-times"></i> Cancel
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Image preview functionality
+        function previewImage(input) {
+            const preview = document.getElementById('image-preview');
+            if (input.files && input.files[0]) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    preview.src = e.target.result;
+                    preview.style.display = 'block';
+                }
+                reader.readAsDataURL(input.files[0]);
+            }
+        }
+
+        // Make navigation menu items active on click
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.querySelectorAll('.nav-menu a').forEach(item => {
+                    item.classList.remove('active');
+                });
+                this.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>

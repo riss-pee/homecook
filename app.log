@@ -1,0 +1,204 @@
+2025-03-26 23:07:38,653 - __main__ - INFO - Successfully connected to MongoDB
+2025-03-26 23:07:38,679 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.12:5000
+2025-03-26 23:07:38,679 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-03-26 23:07:38,680 - werkzeug - INFO -  * Restarting with stat
+2025-03-26 23:07:39,787 - __main__ - INFO - Successfully connected to MongoDB
+2025-03-26 23:07:39,805 - werkzeug - WARNING -  * Debugger is active!
+2025-03-26 23:07:39,808 - werkzeug - INFO -  * Debugger PIN: 847-765-210
+2025-03-26 23:08:02,098 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:08:02] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-03-26 23:08:02,174 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:08:02] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:08:02,175 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:08:02] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-03-26 23:08:02,209 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:08:02] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=30Juku43dU0dwpVwyc24 HTTP/1.1" 200 -
+2025-03-26 23:08:02,217 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:08:02] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-03-26 23:18:34,574 - werkzeug - INFO -  * Detected change in 'C:\\Users\\rspac\\Documents\\python\\HomeCook\\app.py', reloading
+2025-03-26 23:18:35,202 - werkzeug - INFO -  * Restarting with stat
+2025-03-26 23:18:36,278 - __main__ - INFO - Successfully connected to MongoDB
+2025-03-26 23:18:36,292 - werkzeug - WARNING -  * Debugger is active!
+2025-03-26 23:18:36,295 - werkzeug - INFO -  * Debugger PIN: 847-765-210
+2025-03-26 23:20:31,380 - werkzeug - INFO -  * Detected change in 'C:\\Users\\rspac\\Documents\\python\\HomeCook\\app.py', reloading
+2025-03-26 23:20:32,180 - werkzeug - INFO -  * Restarting with stat
+2025-03-26 23:20:33,220 - __main__ - INFO - Successfully connected to MongoDB
+2025-03-26 23:20:33,237 - werkzeug - WARNING -  * Debugger is active!
+2025-03-26 23:20:33,239 - werkzeug - INFO -  * Debugger PIN: 847-765-210
+2025-03-26 23:20:43,608 - __main__ - INFO - Successfully connected to MongoDB
+2025-03-26 23:20:43,632 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.12:5000
+2025-03-26 23:20:43,632 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-03-26 23:20:43,633 - werkzeug - INFO -  * Restarting with stat
+2025-03-26 23:20:44,651 - __main__ - INFO - Successfully connected to MongoDB
+2025-03-26 23:20:44,663 - werkzeug - WARNING -  * Debugger is active!
+2025-03-26 23:20:44,665 - werkzeug - INFO -  * Debugger PIN: 847-765-210
+2025-03-26 23:20:51,243 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:20:51] "GET / HTTP/1.1" 200 -
+2025-03-26 23:20:51,320 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:20:51] "[36mGET /static/images/logo.png HTTP/1.1[0m" 304 -
+2025-03-26 23:20:51,321 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:20:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:20:51,508 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:20:51] "[33mGET /images/download(2).jpeg HTTP/1.1[0m" 404 -
+2025-03-26 23:20:55,063 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:20:55] "GET /user_login HTTP/1.1" 200 -
+2025-03-26 23:20:59,857 - flask_wtf.csrf - INFO - The CSRF token is missing.
+2025-03-26 23:20:59,858 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:20:59] "[31m[1mPOST /user_login HTTP/1.1[0m" 400 -
+2025-03-26 23:21:09,331 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:21:09] "GET /cook_login HTTP/1.1" 200 -
+2025-03-26 23:21:09,338 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:21:09] "[36mGET /static/images/logo.png HTTP/1.1[0m" 304 -
+2025-03-26 23:21:09,338 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:21:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:21:15,254 - flask_wtf.csrf - INFO - The CSRF token is missing.
+2025-03-26 23:21:15,255 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:21:15] "[31m[1mPOST /cook_login HTTP/1.1[0m" 400 -
+2025-03-26 23:21:34,634 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:21:34] "GET /user_login HTTP/1.1" 200 -
+2025-03-26 23:21:40,557 - flask_wtf.csrf - INFO - The CSRF token is missing.
+2025-03-26 23:21:40,558 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:21:40] "[31m[1mPOST /user_login HTTP/1.1[0m" 400 -
+2025-03-26 23:26:44,578 - flask_wtf.csrf - INFO - The CSRF token is missing.
+2025-03-26 23:26:44,579 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:26:44] "[31m[1mPOST /user_login HTTP/1.1[0m" 400 -
+2025-03-26 23:26:57,902 - __main__ - INFO - Successfully connected to MongoDB
+2025-03-26 23:26:57,924 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.12:5000
+2025-03-26 23:26:57,925 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-03-26 23:26:57,926 - werkzeug - INFO -  * Restarting with stat
+2025-03-26 23:26:58,952 - __main__ - INFO - Successfully connected to MongoDB
+2025-03-26 23:26:58,964 - werkzeug - WARNING -  * Debugger is active!
+2025-03-26 23:26:58,967 - werkzeug - INFO -  * Debugger PIN: 847-765-210
+2025-03-26 23:27:01,534 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:27:01] "GET / HTTP/1.1" 200 -
+2025-03-26 23:27:01,603 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:27:01] "[36mGET /static/images/logo.png HTTP/1.1[0m" 304 -
+2025-03-26 23:27:01,604 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:27:01] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:27:01,751 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:27:01] "[33mGET /images/download(2).jpeg HTTP/1.1[0m" 404 -
+2025-03-26 23:27:02,809 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:27:02] "GET /user_login HTTP/1.1" 200 -
+2025-03-26 23:27:08,359 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:27:08] "[32mPOST /user_login HTTP/1.1[0m" 302 -
+2025-03-26 23:27:08,374 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:27:08] "GET /meals HTTP/1.1" 200 -
+2025-03-26 23:27:08,384 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:27:08] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:27:21,520 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:27:21] "GET /cook_login HTTP/1.1" 200 -
+2025-03-26 23:27:21,528 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:27:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:27:21,528 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:27:21] "[36mGET /static/images/logo.png HTTP/1.1[0m" 304 -
+2025-03-26 23:27:27,757 - flask_wtf.csrf - INFO - The CSRF token is missing.
+2025-03-26 23:27:27,757 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:27:27] "[31m[1mPOST /cook_login HTTP/1.1[0m" 400 -
+2025-03-26 23:27:30,798 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:27:30] "GET /cook_login HTTP/1.1" 200 -
+2025-03-26 23:28:13,913 - flask_wtf.csrf - INFO - The CSRF token is missing.
+2025-03-26 23:28:13,914 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:28:13] "[31m[1mPOST /cook_login HTTP/1.1[0m" 400 -
+2025-03-26 23:30:41,302 - __main__ - INFO - Successfully connected to MongoDB
+2025-03-26 23:30:41,326 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.12:5000
+2025-03-26 23:30:41,326 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-03-26 23:30:41,328 - werkzeug - INFO -  * Restarting with stat
+2025-03-26 23:30:42,350 - __main__ - INFO - Successfully connected to MongoDB
+2025-03-26 23:30:42,362 - werkzeug - WARNING -  * Debugger is active!
+2025-03-26 23:30:42,366 - werkzeug - INFO -  * Debugger PIN: 847-765-210
+2025-03-26 23:30:44,084 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:30:44] "GET / HTTP/1.1" 200 -
+2025-03-26 23:30:44,188 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:30:44] "[36mGET /static/images/logo.png HTTP/1.1[0m" 304 -
+2025-03-26 23:30:44,189 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:30:44] "GET /static/style.css HTTP/1.1" 200 -
+2025-03-26 23:30:44,253 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:30:44] "[33mGET /images/download(2).jpeg HTTP/1.1[0m" 404 -
+2025-03-26 23:30:48,417 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:30:48] "GET /user_login HTTP/1.1" 200 -
+2025-03-26 23:30:54,949 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:30:54] "[32mPOST /user_login HTTP/1.1[0m" 302 -
+2025-03-26 23:30:54,961 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:30:54] "GET /meals HTTP/1.1" 200 -
+2025-03-26 23:30:54,971 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:30:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:30:58,086 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:30:58] "GET /cook_login HTTP/1.1" 200 -
+2025-03-26 23:30:58,093 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:30:58] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:30:58,093 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:30:58] "[36mGET /static/images/logo.png HTTP/1.1[0m" 304 -
+2025-03-26 23:31:04,036 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:31:04] "POST /cook_login HTTP/1.1" 200 -
+2025-03-26 23:31:04,043 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:31:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:31:04,044 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:31:04] "[36mGET /static/images/logo.png HTTP/1.1[0m" 304 -
+2025-03-26 23:31:10,532 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:31:10] "POST /cook_login HTTP/1.1" 200 -
+2025-03-26 23:31:10,540 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:31:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:31:10,540 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:31:10] "[36mGET /static/images/logo.png HTTP/1.1[0m" 304 -
+2025-03-26 23:31:43,126 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:31:43] "GET /register_cook HTTP/1.1" 200 -
+2025-03-26 23:32:07,236 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:32:07] "[32mPOST /register_cook HTTP/1.1[0m" 302 -
+2025-03-26 23:32:07,243 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:32:07] "GET /register_cook HTTP/1.1" 200 -
+2025-03-26 23:32:33,469 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:32:33] "[32mPOST /register_cook HTTP/1.1[0m" 302 -
+2025-03-26 23:32:33,476 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:32:33] "GET / HTTP/1.1" 200 -
+2025-03-26 23:32:33,487 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:32:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:32:33,488 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:32:33] "[36mGET /static/images/logo.png HTTP/1.1[0m" 304 -
+2025-03-26 23:32:36,712 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:32:36] "GET /cook_login HTTP/1.1" 200 -
+2025-03-26 23:32:36,720 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:32:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:32:36,720 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:32:36] "[36mGET /static/images/logo.png HTTP/1.1[0m" 304 -
+2025-03-26 23:32:48,521 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:32:48] "[35m[1mPOST /cook_login HTTP/1.1[0m" 500 -
+2025-03-26 23:32:48,532 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:32:48] "[36mGET /cook_login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:32:48,533 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:32:48] "[36mGET /cook_login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-03-26 23:32:48,539 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:32:48] "GET /cook_login?__debugger__=yes&cmd=resource&f=console.png&s=2EHGFLrztqh8biU2f01p HTTP/1.1" 200 -
+2025-03-26 23:39:12,969 - werkzeug - INFO -  * Detected change in 'C:\\Users\\rspac\\Documents\\python\\HomeCook\\app.py', reloading
+2025-03-26 23:39:13,630 - werkzeug - INFO -  * Restarting with stat
+2025-03-26 23:39:14,660 - __main__ - INFO - Successfully connected to MongoDB
+2025-03-26 23:39:14,674 - werkzeug - WARNING -  * Debugger is active!
+2025-03-26 23:39:14,677 - werkzeug - INFO -  * Debugger PIN: 847-765-210
+2025-03-26 23:41:04,232 - werkzeug - INFO -  * Detected change in 'C:\\Users\\rspac\\Documents\\python\\HomeCook\\app.py', reloading
+2025-03-26 23:41:04,600 - werkzeug - INFO -  * Restarting with stat
+2025-03-26 23:41:05,613 - __main__ - INFO - Successfully connected to MongoDB
+2025-03-26 23:41:05,628 - werkzeug - WARNING -  * Debugger is active!
+2025-03-26 23:41:05,632 - werkzeug - INFO -  * Debugger PIN: 847-765-210
+2025-03-26 23:41:12,959 - __main__ - INFO - Successfully connected to MongoDB
+2025-03-26 23:41:12,981 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.12:5000
+2025-03-26 23:41:12,982 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-03-26 23:41:12,983 - werkzeug - INFO -  * Restarting with stat
+2025-03-26 23:41:13,964 - __main__ - INFO - Successfully connected to MongoDB
+2025-03-26 23:41:13,976 - werkzeug - WARNING -  * Debugger is active!
+2025-03-26 23:41:13,979 - werkzeug - INFO -  * Debugger PIN: 847-765-210
+2025-03-26 23:41:15,479 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:41:15] "GET / HTTP/1.1" 200 -
+2025-03-26 23:41:15,547 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:41:15] "[36mGET /static/images/logo.png HTTP/1.1[0m" 304 -
+2025-03-26 23:41:15,550 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:41:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:41:15,635 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:41:15] "[33mGET /images/download(2).jpeg HTTP/1.1[0m" 404 -
+2025-03-26 23:41:16,726 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:41:16] "GET /user_login HTTP/1.1" 200 -
+2025-03-26 23:41:22,769 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:41:22] "GET /cook_login HTTP/1.1" 200 -
+2025-03-26 23:41:22,776 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:41:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:41:22,776 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:41:22] "[36mGET /static/images/logo.png HTTP/1.1[0m" 304 -
+2025-03-26 23:41:29,914 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:41:29] "[32mPOST /cook_login HTTP/1.1[0m" 302 -
+2025-03-26 23:41:29,920 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:41:29] "[32mGET /cook_dashboard HTTP/1.1[0m" 302 -
+2025-03-26 23:41:29,926 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:41:29] "GET / HTTP/1.1" 200 -
+2025-03-26 23:41:29,937 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:41:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:41:29,937 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:41:29] "[36mGET /static/images/logo.png HTTP/1.1[0m" 304 -
+2025-03-26 23:41:34,170 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:41:34] "GET /cook_login HTTP/1.1" 200 -
+2025-03-26 23:41:34,177 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:41:34] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:41:34,178 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:41:34] "[36mGET /static/images/logo.png HTTP/1.1[0m" 304 -
+2025-03-26 23:41:51,735 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:41:51] "POST /cook_login HTTP/1.1" 200 -
+2025-03-26 23:41:51,746 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:41:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:41:51,746 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:41:51] "[36mGET /static/images/logo.png HTTP/1.1[0m" 304 -
+2025-03-26 23:47:21,066 - werkzeug - INFO -  * Detected change in 'C:\\Users\\rspac\\Documents\\python\\HomeCook\\app.py', reloading
+2025-03-26 23:47:21,502 - werkzeug - INFO -  * Restarting with stat
+2025-03-26 23:47:22,648 - __main__ - INFO - Successfully connected to MongoDB
+2025-03-26 23:47:22,662 - werkzeug - WARNING -  * Debugger is active!
+2025-03-26 23:47:22,664 - werkzeug - INFO -  * Debugger PIN: 847-765-210
+2025-03-26 23:47:42,499 - werkzeug - INFO -  * Detected change in 'C:\\Users\\rspac\\Documents\\python\\HomeCook\\app.py', reloading
+2025-03-26 23:47:42,904 - werkzeug - INFO -  * Restarting with stat
+2025-03-26 23:47:43,905 - __main__ - INFO - Successfully connected to MongoDB
+2025-03-26 23:47:43,919 - werkzeug - WARNING -  * Debugger is active!
+2025-03-26 23:47:43,921 - werkzeug - INFO -  * Debugger PIN: 847-765-210
+2025-03-26 23:48:19,150 - __main__ - INFO - Successfully connected to MongoDB
+2025-03-26 23:48:19,174 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.12:5000
+2025-03-26 23:48:19,175 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-03-26 23:48:19,175 - werkzeug - INFO -  * Restarting with stat
+2025-03-26 23:48:20,178 - __main__ - INFO - Successfully connected to MongoDB
+2025-03-26 23:48:20,193 - werkzeug - WARNING -  * Debugger is active!
+2025-03-26 23:48:20,196 - werkzeug - INFO -  * Debugger PIN: 847-765-210
+2025-03-26 23:48:21,688 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:48:21] "GET / HTTP/1.1" 200 -
+2025-03-26 23:48:21,765 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:48:21] "[36mGET /static/images/logo.png HTTP/1.1[0m" 304 -
+2025-03-26 23:48:21,767 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:48:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:48:21,772 - werkzeug - INFO - 127.0.0.1 - - [26/Mar/2025 23:48:21] "[33mGET /images/download(2).jpeg HTTP/1.1[0m" 404 -
+2025-03-26 23:48:37,303 - werkzeug - INFO - 192.168.0.12 - - [26/Mar/2025 23:48:37] "GET / HTTP/1.1" 200 -
+2025-03-26 23:48:37,330 - werkzeug - INFO - 192.168.0.12 - - [26/Mar/2025 23:48:37] "GET /static/style.css HTTP/1.1" 200 -
+2025-03-26 23:48:37,330 - werkzeug - INFO - 192.168.0.12 - - [26/Mar/2025 23:48:37] "GET /static/images/logo.png HTTP/1.1" 200 -
+2025-03-26 23:48:37,450 - werkzeug - INFO - 192.168.0.12 - - [26/Mar/2025 23:48:37] "[33mGET /images/download(2).jpeg HTTP/1.1[0m" 404 -
+2025-03-26 23:48:37,464 - werkzeug - INFO - 192.168.0.12 - - [26/Mar/2025 23:48:37] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-03-26 23:49:04,174 - werkzeug - INFO - 192.168.0.12 - - [26/Mar/2025 23:49:04] "GET /user_login HTTP/1.1" 200 -
+2025-03-26 23:49:15,825 - werkzeug - INFO - 192.168.0.12 - - [26/Mar/2025 23:49:15] "GET /cook_login HTTP/1.1" 200 -
+2025-03-26 23:49:15,834 - werkzeug - INFO - 192.168.0.12 - - [26/Mar/2025 23:49:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:49:15,834 - werkzeug - INFO - 192.168.0.12 - - [26/Mar/2025 23:49:15] "[36mGET /static/images/logo.png HTTP/1.1[0m" 304 -
+2025-03-26 23:49:23,455 - werkzeug - INFO - 192.168.0.12 - - [26/Mar/2025 23:49:23] "[32mPOST /cook_login HTTP/1.1[0m" 302 -
+2025-03-26 23:49:23,462 - werkzeug - INFO - 192.168.0.12 - - [26/Mar/2025 23:49:23] "GET /cook_login HTTP/1.1" 200 -
+2025-03-26 23:49:23,469 - werkzeug - INFO - 192.168.0.12 - - [26/Mar/2025 23:49:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 23:49:23,469 - werkzeug - INFO - 192.168.0.12 - - [26/Mar/2025 23:49:23] "[36mGET /static/images/logo.png HTTP/1.1[0m" 304 -
+2025-03-26 23:54:19,938 - werkzeug - INFO -  * Detected change in 'C:\\Users\\rspac\\Documents\\python\\HomeCook\\app.py', reloading
+2025-03-26 23:54:20,715 - werkzeug - INFO -  * Restarting with stat
+2025-03-26 23:54:21,821 - __main__ - INFO - Successfully connected to MongoDB
+2025-03-26 23:56:47,933 - __main__ - INFO - Successfully connected to MongoDB
+2025-03-27 00:02:50,968 - __main__ - ERROR - Database connection error: your_mongodb_connection_string:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 67e44834d64af83aa0d1aa62, topology_type: Unknown, servers: [<ServerDescription ('your_mongodb_connection_string', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('your_mongodb_connection_string:27017: [Errno 11001] getaddrinfo failed (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2025-03-27 21:50:38,190 - __main__ - ERROR - Database connection error: your_mongodb_connection_string:27017: [Errno 11001] getaddrinfo failed, Timeout: 30s, Topology Description: <TopologyDescription id: 67e57ab751a303abc3bae869, topology_type: Unknown, servers: [<ServerDescription ('your_mongodb_connection_string', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('your_mongodb_connection_string:27017: [Errno 11001] getaddrinfo failed')>]>
+2025-03-27 21:52:05,183 - __main__ - ERROR - Database connection error: your_mongodb_connection_string:27017: [Errno 11001] getaddrinfo failed, Timeout: 30s, Topology Description: <TopologyDescription id: 67e57b0ee5e6880fe5509495, topology_type: Unknown, servers: [<ServerDescription ('your_mongodb_connection_string', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('your_mongodb_connection_string:27017: [Errno 11001] getaddrinfo failed')>]>
+2025-03-27 21:57:26,972 - __main__ - ERROR - Database connection error: your_mongodb_connection_string:27017: [Errno 11001] getaddrinfo failed, Timeout: 30s, Topology Description: <TopologyDescription id: 67e57c50caf551b23e907a0d, topology_type: Unknown, servers: [<ServerDescription ('your_mongodb_connection_string', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('your_mongodb_connection_string:27017: [Errno 11001] getaddrinfo failed')>]>
+2025-03-27 22:00:47,648 - __main__ - ERROR - Database connection error: your_mongodb_connection_string:27017: [Errno 11001] getaddrinfo failed, Timeout: 30s, Topology Description: <TopologyDescription id: 67e57d19d105222dc5b6305a, topology_type: Unknown, servers: [<ServerDescription ('your_mongodb_connection_string', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('your_mongodb_connection_string:27017: [Errno 11001] getaddrinfo failed')>]>

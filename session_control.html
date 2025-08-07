@@ -1,0 +1,57 @@
+<script>
+    // Enhanced Session Control for Back/Forward Navigation and Cache Prevention
+    document.addEventListener('DOMContentLoaded', function() {
+        // Check if the user is navigating via back/forward button
+        const navigationType = window.performance?.navigation?.type || 
+                             window.performance?.getEntriesByType('navigation')[0]?.type;
+        
+        // Handle back/forward navigation
+        if (navigationType === 'back_forward') {
+            checkSessionValidity().then(isValid => {
+                if (!isValid) {
+                    redirectToLogin();
+                }
+            });
+        }
+    
+        // Force reload if page was restored from cache
+        window.onpageshow = function(event) {
+            if (event.persisted) {
+                checkSessionValidity().then(isValid => {
+                    if (!isValid) {
+                        redirectToLogin();
+                    } else {
+                        window.location.reload();
+                    }
+                });
+            }
+        };
+    
+        // Function to check session validity
+        async function checkSessionValidity() {
+            try {
+                const response = await fetch('/check_session');
+                const data = await response.json();
+                return data.authenticated;
+            } catch (error) {
+                console.error('Session check failed:', error);
+                return false;
+            }
+        }
+    
+        // Function to redirect to appropriate login page
+        function redirectToLogin() {
+            const currentPath = window.location.pathname;
+            
+            // Redirect cooks to cook login, users to user login
+            if (currentPath.includes('/cook') || currentPath.includes('/add_dish')) {
+                window.location.href = '{{ url_for("cook_login") }}';
+            } else {
+                window.location.href = '{{ url_for("user_login") }}';
+            }
+            
+            // Prevent any further execution
+            throw new Error('Redirecting to login');
+        }
+    });
+    </script>

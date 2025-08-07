@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your Orders</title>
+    <style>
+        .order-card {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+        .pending { background-color: #fff3cd; }
+        .preparing { background-color: #cce5ff; }
+        .ready { background-color: #d4edda; }
+    </style>
+    {% include 'includes/session_control.html' %}
+</head>
+<body>
+    <h1>Your Received Orders</h1>
+    
+    {% for order in orders %}
+    <div class="order-card {{ order.status }}">
+        <h3>{{ order.meal_name }} (x{{ order.quantity }})</h3>
+        <p>Ordered by: {{ order.user_name }}</p>
+        <p>Price: ${{ "%.2f"|format(order.meal_price) }} each</p>
+        <p>Total: ${{ "%.2f"|format(order.meal_price * order.quantity) }}</p>
+        <p>Status: {{ order.status|capitalize }}</p>
+        <p>Order Date: {{ order.order_date.strftime('%Y-%m-%d %H:%M') }}</p>
+        
+        <div class="status-actions">
+            <select class="status-select" data-order-id="{{ order._id|string }}">
+                <option value="pending" {% if order.status == 'pending' %}selected{% endif %}>Pending</option>
+                <option value="preparing" {% if order.status == 'preparing' %}selected{% endif %}>Preparing</option>
+                <option value="ready" {% if order.status == 'ready' %}selected{% endif %}>Ready</option>
+            </select>
+            <button class="update-status-btn">Update</button>
+        </div>
+    </div>
+    {% else %}
+    <p>No orders received yet.</p>
+    {% endfor %}
+
+    <script>
+        document.querySelectorAll('.update-status-btn').forEach(button => {
+            button.addEventListener('click', async (e) => {
+                const card = e.target.closest('.order-card');
+                const select = card.querySelector('.status-select');
+                const orderId = select.getAttribute('data-order-id');
+                const newStatus = select.value;
+                
+                try {
+                    const response = await fetch('/update_order_status', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                        },
+                        body: JSON.stringify({
+                            order_id: orderId,
+                            status: newStatus
+                        }),
+                    });
+                    
+                    const data = await response.json();
+                    
+                    if (response.ok) {
+                        alert('Status updated successfully!');
+                        // Update the card's class to reflect new status
+                        card.className = `order-card ${newStatus}`;
+                    } else {
+                        alert('Error: ' + data.message);
+                    }
+                } catch (error) {
+                    console.error('Error:', error);
+                    alert('Failed to update status');
+                }
+            });
+        });
+    </script>
+
+<script>
+    // Session control for back/forward navigation
+    document.addEventListener('DOMContentLoaded', function() {
+        // Check if page was loaded from cache (back/forward)
+        if (window.performance && window.performance.navigation.type === 2) {
+            fetch('/check_session')
+                .then(response => response.json())
+                .then(data => {
+                    if (!data.authenticated) {
+                        window.location.href = '/user_login';
+                    }
+                });
+        }
+        
+        // Force reload if page was restored from bfcache
+        window.onpageshow = function(event) {
+            if (event.persisted) {
+                window.location.reload();
+            }
+        };
+    });
+    </script>
+    
+</body>
+</html>

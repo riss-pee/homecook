@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - HomeCook</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    {% include 'includes/session_control.html' %}
+</head>
+<body>
+    <header>
+        <h1>HomeCook</h1>
+        <nav>
+            <a href="{{ url_for('index') }}">Home</a>
+            <a href="{{ url_for('logout') }}">Logout</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Welcome to Your Dashboard!</h2>
+        <p>Place an order, track your orders, or leave a review.</p>
+        <a href="{{ url_for('order') }}">Place an Order</a>
+        <a href="{{ url_for('tracking') }}">Track Orders</a>
+        <a href="{{ url_for('review') }}">Leave a Review</a>
+    </main>
+
+    <script>
+        // Session control for back/forward navigation
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check if page was loaded from cache (back/forward)
+            if (window.performance && window.performance.navigation.type === 2) {
+                fetch('/check_session')
+                    .then(response => response.json())
+                    .then(data => {
+                        if (!data.authenticated) {
+                            window.location.href = '/user_login';
+                        }
+                    });
+            }
+            
+            // Force reload if page was restored from bfcache
+            window.onpageshow = function(event) {
+                if (event.persisted) {
+                    window.location.reload();
+                }
+            };
+        });
+        </script>
+        
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Menu</title>
+    <style>
+        .menu-container { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+        .dish-card { border: 1px solid #ddd; padding: 15px; border-radius: 8px; }
+        .dish-image { width: 100%; height: 200px; object-fit: cover; }
+        .spice-level { display: inline-block; padding: 2px 8px; border-radius: 4px; }
+        .spicy { background: #ff6b6b; color: white; }
+        .medium { background: #ffd166; }
+        .mild { background: #06d6a0; color: white; }
+    </style>
+    {% include 'includes/session_control.html' %}
+</head>
+<body>
+    <h1>Available Dishes</h1>
+    
+    <div class="menu-container">
+        {% for dish in dishes %}
+        <div class="dish-card">
+            {% if dish.image_url %}
+            <img src="{{ dish.image_url }}" alt="{{ dish.name }}" class="dish-image">
+            {% endif %}
+            <h2>{{ dish.name }}</h2>
+            <p>{{ dish.description }}</p>
+            <p><strong>Price:</strong> ${{ dish.price }}</p>
+            <p><strong>Cook:</strong> {{ dish.cook_name }} ({{ dish.cook_specialty }})</p>
+            <p><strong>Ingredients:</strong> {{ dish.ingredients|join(', ') }}</p>
+            <p><strong>Ready in:</strong> {{ dish.cooking_time }} mins</p>
+            <span class="spice-level {{ dish.spice_level }}">
+                {{ dish.spice_level|capitalize }}
+            </span>
+            <button>Add to Order</button>
+        </div>
+        {% endfor %}
+    </div>
+
+    <script>
+        // Session control for back/forward navigation
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check if page was loaded from cache (back/forward)
+            if (window.performance && window.performance.navigation.type === 2) {
+                fetch('/check_session')
+                    .then(response => response.json())
+                    .then(data => {
+                        if (!data.authenticated) {
+                            window.location.href = '/user_login';
+                        }
+                    });
+            }
+            
+            // Force reload if page was restored from bfcache
+            window.onpageshow = function(event) {
+                if (event.persisted) {
+                    window.location.reload();
+                }
+            };
+        });
+        </script>
+        
+</body>
+</html>

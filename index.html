@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomeCook - Healthy Food Delivery</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="modern-header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="{{ url_for('static', filename='images/logo.png') }}" alt="HomeCook Logo">
+            </div>
+            <nav class="header-actions">
+                <a href="{{ url_for('user_login') }}" class="header-link">Sign In</a>
+                <a href="{{ url_for('cook_login') }}" class="header-link cook-link">Become a Cook</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="modern-hero">
+            <div class="hero-content">
+                <h1>Discover <span>Home-Cooked</span> Happiness</h1>
+                <p class="hero-subtitle">Healthy, homemade meals prepared with love by talented cooks in your community</p>
+                <div class="cta-buttons">
+                    <a href="{{ url_for('user_login') }}" class="cta-button primary">
+                        <i class="fas fa-utensils"></i> Order Meals
+                    </a>
+                    <a href="{{ url_for('cook_login') }}" class="cta-button secondary">
+                        <i class="fas fa-user-chef"></i> Join as Cook
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="{{ url_for('static', filename='images/hero-food.png') }}" alt="Delicious home-cooked meal">
+            </div>
+        </section>
+    </main>
+
+    <footer class="modern-footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="{{ url_for('static', filename='images/logo-white.png') }}" alt="HomeCook Logo">
+            </div>
+            <div class="footer-links">
+                <a href="#">About Us</a>
+                <a href="#">How It Works</a>
+                <a href="#">Safety</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 HomeCook. All rights reserved. <span>·</span> <a href="#">Privacy Policy</a> <span>·</span> <a href="#">Terms of Service</a></p>
+        </div>
+    </footer>
+</body>
+</html>
